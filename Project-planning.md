@@ -31,7 +31,7 @@ The project must be finished before may 18. Milestones for when certain steps in
 
 ## The type of data handled
 
-The data handled in this project is from an eukaryot and a whole genome assembly is to be made. I will obtain trancriptome data, PacBio reads and Illumina reads. PacBio reads are long-reads and Illumina reads are short-reads and are from the fruit stalk of the durian fruit Durio zibethinus Musang King. The transcriptome data is RNA-seq data and are from the stem, root, leaf and aril from the durio zibethinus Musang King. However, some of the arils are also from the durio zibethinus Monthong. 
+The data handled in this project is from an eukaryot and a whole genome assembly is to be made. I will obtain trancriptome data, PacBio reads and Illumina reads. PacBio reads are long-reads and Illumina reads are short-reads and are from the fruit stalk of the durian fruit Durio zibethinus Musang King. The transcriptome data is RNA-seq data and is from the stem, root, leaf and aril of the durio zibethinus Musang King. However, some of the arils are also from the durio zibethinus Monthong. 
   
 This will result in a big amount of data, which means a lot of space is needed in order to store the data. This may cause a problem if only storing in the home directory since I only got 32 Gb. However, if more space is needed, I will create a personal folder within the project directory and save the data there. I will also compress big data files in order to save space! 
 
