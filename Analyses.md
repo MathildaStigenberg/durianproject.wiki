@@ -1,5 +1,10 @@
 ## FASTQC 
-The rawdata obtained were quality checked by using the software FastQC. The commands used for this step can be seen in the code page. Thereafter, a scaffold was chosen to continue the other analyses with. The scaffold 6 was chosen and the quality reports for that scaffold were downloaded.  
+The rawdata obtained were quality checked by using the software FastQC. The commands used for this step can be seen in the code page. Thereafter, a scaffold was chosen to continue the other analyses with. The scaffold 10 was chosen and the quality reports for that scaffold were downloaded. 
 
+**Illumina quality report**
+
+**Pacbio quality report**
+
+**Transcriptomic quality report**
 
 ej trimma på illumina, trimma de som är otrimmade . använd allt sen vid mapping. välj bara en scaffold. 
