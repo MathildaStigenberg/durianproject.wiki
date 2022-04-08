@@ -9,7 +9,7 @@ fastqc -o /home/mathi/genome_analysis/durianproject/analyses/2_fastqc_pacbio/ -t
 fastqc -o /home/mathi/genome_analysis/durianproject/analyses/3_fastqc_transcriptome/trimmed/ -t 2 *.fastq.gz
 
 fastqc -o /home/mathi/genome_analysis/durianproject/analyses/3_fastqc_transcriptome/untrimmed/ -t 2 *.fastq.gz
-
+```
 ## CANU
 #!/bin/bash -l
 #SBATCH -A uppmax2022-2-5
@@ -27,5 +27,5 @@ module load canu/2.2
 # Your commands    
 
 canu -d /home/mathi/genome_analysis/durianproject/analyses/2_assembly -p ass_pb genomeSize=24m useGrid=False corThreads=4 -pacbio /home/mathi/genome_analysis/durianproject/4_Tean_Teh_2017/pacbio_data/SRR6037732_scaffold_10.fq.gz
-
+```
 ## TRIMMOMATIC
