@@ -8,7 +8,7 @@ The chosen paper is the fourth one, which is about the whole genome assembly of 
 
 The analyses that will be performed and the softwares that are going to be used can be seen in the diagram below, figure 1. This image (figure 1) represents the workflow to follow in order to finish the project.
 
-![image](https://user-images.githubusercontent.com/98012841/160614717-6f0883ce-a069-482e-82bd-b9532334a45b.png)
+![image](https://user-images.githubusercontent.com/98012841/162462022-72cc0fe4-9c9c-4f82-8256-d30f0fe7e4dc.png)
 
 Figure 1. Workflow of project. The analyses that will be done and the softwares that are going to be used can be displayed, as well as the input data and output data.
 
