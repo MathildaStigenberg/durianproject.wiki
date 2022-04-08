@@ -9,8 +9,9 @@ fastqc -o /home/mathi/genome_analysis/durianproject/analyses/2_fastqc_pacbio/ -t
 fastqc -o /home/mathi/genome_analysis/durianproject/analyses/3_fastqc_transcriptome/trimmed/ -t 2 *.fastq.gz
 
 fastqc -o /home/mathi/genome_analysis/durianproject/analyses/3_fastqc_transcriptome/untrimmed/ -t 2 *.fastq.gz
-```
+
 ## CANU
+```
 #!/bin/bash -l
 #SBATCH -A uppmax2022-2-5
 #SBATCH -M snowy
