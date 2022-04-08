@@ -8,3 +8,10 @@ The rawdata obtained were quality checked by using the software FastQC. The comm
 **Transcriptomic quality report**
 
 ej trimma på illumina, trimma de som är otrimmade . använd allt sen vid mapping. välj bara en scaffold. 
+
+## CANU
+The pacbio scaffold 10 data was assembled using the program canu. A script was made and can be seen in the code section and was runned with the command sbatch. 
+
+## TRIMMOMATIC
+
+The untrimmed transcriptomic data was trimmed using the program trimmomatic. A script was made and can be seen in the code section and was runned with the command sbatch. 
