@@ -17,4 +17,4 @@ The pacbio scaffold 10 data was assembled using the program canu. A script was m
 The untrimmed transcriptomic data was trimmed using the program trimmomatic. A script was made and can be seen in the code section and was runned with the command sbatch. 
 
 ## BWA
-Mapping of the illumina reads (scaffold 10 1P and scaffold 10 2P) and the assembled pacbio scaffold 10 data was done so with the program BWA so that the assembly thereafter could be corrected with the illumina reads. The code can be seen in the code section and the script was runned with the command sbatch. 
+Mapping of the illumina reads (scaffold 10 1P and scaffold 10 2P) and the assembled pacbio scaffold 10 data was done with the program BWA so that the assembly thereafter could be corrected with the illumina reads. The code can be seen in the code section and the script was runned with the command sbatch. 
