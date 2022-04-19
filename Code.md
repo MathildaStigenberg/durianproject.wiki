@@ -1,6 +1,6 @@
 ## FASTQC
 
-module load bioinfo-tools FastQC/11.0.9
+module load bioinfo-tools FastQC/0.11.9
 
 fastqc -o /home/mathi/genome_analysis/durianproject/analyses/1_fastqc_illumina/ -t 2 *.fastq.gz
 
