@@ -19,4 +19,7 @@ The untrimmed transcriptomic data was trimmed using the program trimmomatic. A s
 Mapping of the illumina reads (scaffold 10 1P and scaffold 10 2P) and the assembled pacbio scaffold 10 data was done with the program BWA so that the assembly thereafter could be corrected with the illumina reads. The code can be seen in the code section and the script was runned with the command sbatch. 
 
 ## PILON
-Improvement of the assembly was made by using the program pilon that required the assembly as imput as well as the aligned bam file from the previous step. A script was made and can be seen on the code page in the section _pilon_. 
+Improvement of the assembly was made by using the program pilon that required the assembly as imput as well as the aligned bam file from the previous step. A script was made and can be seen on the _code_ page in the section _pilon_. 
+
+## QUAST
+Quality assessment was made with quast. The script can be seen on the _code_ page in the section _quast_.
