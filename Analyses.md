@@ -1,5 +1,5 @@
-## FASTQC 
-The rawdata obtained were quality checked by using the software FastQC. The commands used for this step can be seen in the code page. Thereafter, a scaffold was chosen to continue the other analyses with. The scaffold 10 was chosen and the quality reports for that scaffold were downloaded. 
+## FASTQC & MULTIQC
+The rawdata obtained were quality checked by using the software FastQC. The commands used for this step can be seen in the code page. Thereafter, a scaffold was chosen to continue the other analyses with. The scaffold 10 was chosen and a script was done using the program multiqc (the script can be seen on the _code_ page in section _multiqc_) so that the quality reports for scaffold 10 were gathered into a summary report instead. The generated summary reports from illumina, pacbio and the trancriptome were downloaded. 
 
 **Illumina quality report**
 
