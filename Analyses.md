@@ -10,6 +10,7 @@ The rawdata obtained were quality checked by using the software FastQC. The comm
 ![image](https://user-images.githubusercontent.com/98012841/165519777-111b62e7-8a58-47af-9e8f-06aee3f22b67.png)
 
 **Transcriptomic quality report** 
+
 Trimmed:
 ![image](https://user-images.githubusercontent.com/98012841/165520238-80251b65-c08e-48ea-91df-bb938f316d19.png)
 ![image](https://user-images.githubusercontent.com/98012841/165520342-2bf94d3e-35c5-4520-962c-43008721c7a3.png)
