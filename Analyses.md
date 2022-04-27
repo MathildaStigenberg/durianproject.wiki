@@ -2,8 +2,8 @@
 The rawdata obtained were quality checked by using the software FastQC. The commands used for this step can be seen in the _code_ page section _fastaqc_. Thereafter, a scaffold was chosen to continue the other analyses with. The scaffold 10 was chosen and a script was done using the program multiqc (the script can be seen in the _code_ page section _multiqc_) so that the quality reports for scaffold 10 were gathered into a summary report instead. The generated summary reports from illumina, pacbio and the trancriptome were downloaded. 
 
 **Illumina quality report**
-<img scr="https://user-images.githubusercontent.com/98012841/165517760-3a0890f6-455b-4e19-b708-96dd9a51ea1e.png" width="600" height="500">
-![image](https://user-images.githubusercontent.com/98012841/165517920-5b63a7e3-d208-4e5f-9c2e-959d027045ac.png)
+![image](https://user-images.githubusercontent.com/98012841/165523687-6c0ce9d5-6207-49e0-a89c-7e6159dec38d.png)
+![image](https://user-images.githubusercontent.com/98012841/165523739-a6bae6a4-3c1f-40a3-8514-6084bf978566.png)
 
 **Pacbio quality report**
 ![image](https://user-images.githubusercontent.com/98012841/165519723-790c0447-2f7c-49c9-922f-2ff1c4da3b98.png)
