@@ -21,3 +21,6 @@ Improvement of the assembly was made by using the program pilon that required th
 
 ## QUAST
 Quality assessment was made with quast. The script can be seen in the _code_ page section _quast_.
+
+## REPEATMASKER
+The program repeatmasker was used on the fasta file obtained from the pilon analysis. This program was used in order to improve the prediction accuracy  by masking the repeats in the genome. A script was made and can be seen in the _code_ page section _repeatmasker_.  
