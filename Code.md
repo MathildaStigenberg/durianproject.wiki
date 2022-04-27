@@ -157,4 +157,4 @@ multiqc /home/mathi/genome_analysis/durianproject/analyses/1_fastqc/1_fastqc_tra
 
 multiqc /home/mathi/genome_analysis/durianproject/analyses/4_fastqc/4_fastqc_transcriptome_trimmed/*10* -o /home/mathi/genome_analysis/durianproject/analyses/8_multiqc/8_multiqc_transcriptome/8_untrimmed_is_trimmed 
 ```
-## repeatmasker
+## REPEATMASKER
