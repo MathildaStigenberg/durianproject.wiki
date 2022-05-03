@@ -42,3 +42,6 @@ Quality assessment was made with quast. The script can be seen in the _code_ pag
 ## REPEATMASKER
 The program repeatmasker was used on the fasta file obtained from the pilon analysis. This program was used in order to improve the prediction accuracy  by masking the repeats in the genome. A script was made and can be seen in the _code_ page section _repeatmasker_.  
 ***
+
+## STAR
+The program star was used in order to map the RNA-seq reads to the assembled masked genome. A script was made and can be seen in the _code_ page section _star_. 
