@@ -44,4 +44,4 @@ The program repeatmasker was used on the fasta file obtained from the pilon anal
 ***
 
 ## STAR
-The program star was used in order to map the RNA-seq reads to the assembled masked genome. A script was made and can be seen in the _code_ page section _star_. 
+The program star was used in order to map the trimmed RNA-seq reads to the assembled masked genome. A script was made and can be seen in the _code_ page section _star_. 
