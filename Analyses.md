@@ -3,31 +3,38 @@ The rawdata obtained were quality checked by using the software FastQC. The comm
 
 **Illumina quality report**
 ![image](https://user-images.githubusercontent.com/98012841/165523687-6c0ce9d5-6207-49e0-a89c-7e6159dec38d.png)
+Figure 1: A graph of the mean quality scores of the illumina reads. 
 
-![image](https://user-images.githubusercontent.com/98012841/165523739-a6bae6a4-3c1f-40a3-8514-6084bf978566.png)
+As one can see in _figure 1_, the quality of the illumina reads are quite high, since the curves are located in the green area. These might have a high quality due to the fact that illumina reads are short and have a low error rate. It is important that these reads have a high quality since the reads are later going to be used for correcting the genome assembly by mapping the reads to the genome assembly. Since the quality is good, the correcting of the genome assembly will probably be good as well. 
 
 **Pacbio quality report**
 ![image](https://user-images.githubusercontent.com/98012841/165519723-790c0447-2f7c-49c9-922f-2ff1c4da3b98.png)
+Figure 2: A graph of the mean quality score of the pacbio read.
 
-![image](https://user-images.githubusercontent.com/98012841/165519777-111b62e7-8a58-47af-9e8f-06aee3f22b67.png)
+From _figure 2_, one can conclude that the quality of the pacbio read across the base pairs is pretty bad since the curve is located in the red area. This can be due to the fact that pacbio read is long and has a higher error rate than the illumina reads. 
 
 **Transcriptomic quality report** 
 
 Trimmed:
 ![image](https://user-images.githubusercontent.com/98012841/165520238-80251b65-c08e-48ea-91df-bb938f316d19.png)
+Figure 3: A graph of the mean quality scores of the trimmed transcriptomic reads. 
 
-![image](https://user-images.githubusercontent.com/98012841/165520342-2bf94d3e-35c5-4520-962c-43008721c7a3.png)
+The trancriptomic reads have high quality across the base pairs since the curves are located in the green area, as one can see in _figure 3_ above. This high quality is important for the analysis step when the reads are supposed to be mapped against the genome assembly. This will probably result in a good mapping since the quality is high!
+
 
 Untrimmed:
 ![image](https://user-images.githubusercontent.com/98012841/165520443-75df72f8-4494-49cd-8360-d0d21a73c05d.png)
+Figure 4: A graph of the mean quality scores of the untrimmed transcriptomic reads.
 
-![image](https://user-images.githubusercontent.com/98012841/165520514-11e56f24-ccbe-433f-8c0a-e1b30978b7af.png)
+As one can see in the _figure 4_ above, the quality of the untrimmed transcriptomic reads across the base pairs are quite high. The quality is good since the curves are located in the green area. 
+
 
 Trimmed data that previously was untrimmed:
 ![image](https://user-images.githubusercontent.com/98012841/165520662-a055677d-1ac9-447f-81c0-f09f0d7a103c.png)
+Figure 5: A graph of the mean quality scores of the newly trimmed transcriptomic reads. 
 
-![image](https://user-images.githubusercontent.com/98012841/165520728-45e1b9da-1406-4a34-91e5-6cfefab0c07b.png)
-
+In this figure, _figure 5_, one can see the newly trimmed transcriptomic reads that have been trimmed with trimmomatic. The quality of these trimmed transcriptomic reads are quite high since the curves are located in the green area. If comparing with _figure 4_, the quality is quite similar for 2 of the reads. However, this graph also have 2 additional reads which have a lower quality than the other 2 in this graph. This may be due to the fact that 
+the reads are now cropped compared to before, since they are now trimmed. 
 
 ## CANU
 The pacbio scaffold 10 data was assembled using the program canu. A script was made and can be seen in the _code_ page section _canu_ and was runned with the command sbatch. 
