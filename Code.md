@@ -1,8 +1,9 @@
 ## FASTQC
-
+In order to run the program FastQC, the modules bioinfo-tools and FastQC/0.11.9 were loaded, as can be seen below. 
 ```
 module load bioinfo-tools FastQC/0.11.9
 ```
+Then, when standing in the appropriate directory for these quality analyses, these commands below were run in order to obtain quality control for the raw data. 
 ```
 fastqc -o /home/mathi/genome_analysis/durianproject/analyses/1_fastqc_illumina/ -t 2 *.fastq.gz
 ```
@@ -15,7 +16,7 @@ fastqc -o /home/mathi/genome_analysis/durianproject/analyses/3_fastqc_transcript
 ```
 fastqc -o /home/mathi/genome_analysis/durianproject/analyses/3_fastqc_transcriptome/untrimmed/ -t 2 *.fastq.gz
 ``` 
-Following the trimming of the untrimmed transcriptome with trimmomatic, a quality control of the recently trimmed trancriptome was done with the code below. 
+Following the trimming of the untrimmed transcriptome with trimmomatic, a quality control of the recently trimmed trancriptome was done with the command below. 
 ```
 fastqc -o /home/mathi/genome_analysis/durianproject/analyses/4_fastqc/4_fastqc_transcriptome_trimmed/ -t 2 *.fq.gz
 ``` 
@@ -218,4 +219,19 @@ STAR --runThreadN 8 --genomeDir /home/mathi/genome_analysis/durianproject/analys
 STAR --runThreadN 8 --genomeDir /home/mathi/genome_analysis/durianproject/analyses/10_star_mapping/10_indexed_genome --readFilesIn /home/mathi/genome_analysis/durianproject/analyses/3_trim/3_trim_transcript/SRR6040095_scaffold_10_1P.fq.gz /home/mathi/genome_analysis/durianproject/analyses/3_trim/3_trim_transcript/SRR6040095_scaffold_10_2P.fq.gz --readFilesCommand zcat  --outFileNamePrefix /home/mathi/genome_analysis/durianproject/analyses/10_star_mapping/SRR6040095_scaffold_10_P_mapped --outSAMtype BAM Unsorted
 
 STAR --runThreadN 8 --genomeDir /home/mathi/genome_analysis/durianproject/analyses/10_star_mapping/10_indexed_genome --readFilesIn /home/mathi/genome_analysis/durianproject/analyses/3_trim/3_trim_transcript/SRR6040095_scaffold_10_1U.fq.gz /home/mathi/genome_analysis/durianproject/analyses/3_trim/3_trim_transcript/SRR6040095_scaffold_10_2U.fq.gz --readFilesCommand zcat  --outFileNamePrefix /home/mathi/genome_analysis/durianproject/analyses/10_star_mapping/SRR6040095_scaffold_10_U_mapped --outSAMtype BAM Unsorted
+```
+
+## BRAKER
+``` 
+module load bioinfo-tools
+module load augustus/20200915-ed0cb90
+```
+In order to copy the augustus configuration file to the desired directory (cp -vf /sw/bioinfo/GeneMark/4.33-es/snowy/gm_key $HOME/.gm_key), the modules above were loaded and then the command below was run.  
+```
+source $AUGUSTUS_CONFIG_COPY
+``` 
+Then, the following commands below were run in order to have writing access to the configuration file and to copy the GeneMark key to the home directory. 
+```
+chmod a+w -R /home/mathi/genome_analysis/durianproject/analyses/11_braker_annotation/augustus_config/species/
+cp -vf /sw/bioinfo/GeneMark/4.33-es/snowy/gm_key $HOME/.gm_key
 ```
