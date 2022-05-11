@@ -226,8 +226,7 @@ STAR --runThreadN 8 --genomeDir /home/mathi/genome_analysis/durianproject/analys
 module load bioinfo-tools
 module load augustus/20200915-ed0cb90
 ```
-In order to copy the augustus configuration file to the desired directory (/home/mathi/genome_analysis/durianproject/analyses/11_braker_annotation
-), the modules above were loaded and then the command below was run.  
+In order to copy the augustus configuration file to the desired directory (/home/mathi/genome_analysis/durianproject/analyses/11_braker_annotation), the modules above were loaded and then the command below was run.  
 ```
 source $AUGUSTUS_CONFIG_COPY
 ``` 
