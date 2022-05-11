@@ -52,11 +52,13 @@ Improvement of the assembly was made by using the program pilon that required th
 Quality assessment was made with QUAST. The script can be seen in the _code_ page section _quast_.
 
 ![image](https://user-images.githubusercontent.com/98012841/167869538-142a67fb-07af-4573-a055-24f3415cf607.png)
-Table 1: A table showing the 
+
+Table 1: A table showing the values for N50, N75, L50, L75 and the GC content for the corrected genome assembly. 
 
 ![image](https://user-images.githubusercontent.com/98012841/167870004-4757ddb9-8ec2-427d-bc3d-697e88e9e062.png)
-Figure 6: 
+Figure 6: The figure is visualizing the contig sizes for the corrected genome assembly. 
 
+As one can see from _figure 6_, the contig size increases. There are both short and long contigs in the corrected assembled genome and it looks like there is a normal distribution of short and long reads. The plot is cumulative and there is no sudden peak, so one can conclude that the quality of the corrected genome is good. Otherwise, if sudden peaks would exist in the plot, the quality of the genome would be quite bad.
 
 ## REPEATMASKER
 The program repeatMasker was used on the fasta file obtained from the pilon analysis. This program was used in order to improve the prediction accuracy  by masking the repeats in the genome. The type of masking used was hardmasking, which means that the letter N replaced repetitive regions. A script was made and can be seen in the _code_ page section _repeatmasker_. 
