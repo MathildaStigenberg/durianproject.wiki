@@ -5,13 +5,13 @@ The raw data obtained were quality checked by using the software FastQC. The com
 ![image](https://user-images.githubusercontent.com/98012841/165523687-6c0ce9d5-6207-49e0-a89c-7e6159dec38d.png)
 Figure 1: A graph of the mean quality scores of the illumina reads. 
 
-As one can see in _figure 1_, the quality of the illumina reads are quite high, since the curves are located in the green area. These might have a high quality due to the fact that illumina reads are short and have a low error rate. It is important that these reads have a high quality since the reads are later going to be used for correcting the genome assembly by mapping the reads to the genome assembly and use pilon. Since the quality is good, the correcting of the genome assembly will probably be good as well. 
+As one can see in _figure 1_, the quality of the illumina reads are quite high, since the curves are located in the green area. These might have a high quality due to the fact that illumina reads have a low error rate. It is important that these reads have a high quality since the reads are later going to be used for correcting the genome assembly by mapping the reads to the genome assembly and use pilon. Since the quality is good, the correcting of the genome assembly will probably be good as well. 
 
 **Pacbio quality report**
 ![image](https://user-images.githubusercontent.com/98012841/165519723-790c0447-2f7c-49c9-922f-2ff1c4da3b98.png)
 Figure 2: A graph of the mean quality score of the pacbio read.
 
-From _figure 2_, one can conclude that the quality of the pacbio read across the base pairs is pretty bad since the curve is located in the red area. This can be due to the fact that pacbio read is long and has a higher error rate than the illumina reads. 
+From _figure 2_, one can conclude that the quality of the pacbio read across the base pairs is pretty bad since the curve is located in the red area. This can be due to the fact that pacbio read has a higher error rate than the illumina reads. 
 
 **Transcriptomic quality report** 
 
@@ -49,7 +49,7 @@ Mapping of the illumina reads (scaffold 10 1P and scaffold 10 2P) against the as
 Improvement of the assembly was made by using the program pilon that required the assembly as imput as well as the aligned bam file from the previous step. A script was made and can be seen in the _code_ page section _pilon_. 
 
 ## QUAST
-Quality assessment was made with quast. The script can be seen in the _code_ page section _quast_.
+Quality assessment was made with QUAST. The script can be seen in the _code_ page section _quast_.
 
 ## REPEATMASKER
 The program repeatmasker was used on the fasta file obtained from the pilon analysis. This program was used in order to improve the prediction accuracy  by masking the repeats in the genome. The type of masking used was hardmasking, which means that the letter N replaced repetitive regions. A script was made and can be seen in the _code_ page section _repeatmasker_. 
@@ -58,6 +58,7 @@ The program repeatmasker was used on the fasta file obtained from the pilon anal
 The program star was used in order to map the trimmed RNA-seq reads to the assembled masked genome. A script was made and can be seen in the _code_ page section _star_. 
 
 ## BRAKER
-
+BRAKER was used to do a structural annotation of the genome. A script was made and can be seen in the _code_ page section _braker_. 
 
 ## EGGNOGMAPPER
+The program eggNOGmapper was used to do a functional annotation of the assembled masked genome. A script was made and can be seen in the _code_ page section _eggnogmapper_. 
