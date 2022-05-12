@@ -222,6 +222,9 @@ STAR --runThreadN 8 --genomeDir /home/mathi/genome_analysis/durianproject/analys
 ```
 Then, index files for the bam files were made with samtools index in the interactive session. The command can be seen below. 
 ```
+module load bioinfo-tools
+module load samtools
+
 for x in /home/mathi/genome_analysis/durianproject/analyses/10_star_mapping/*.bam
 do
         samtools index $x &
