@@ -220,7 +220,13 @@ STAR --runThreadN 8 --genomeDir /home/mathi/genome_analysis/durianproject/analys
 
 STAR --runThreadN 8 --genomeDir /home/mathi/genome_analysis/durianproject/analyses/10_star_mapping/10_indexed_genome --readFilesIn /home/mathi/genome_analysis/durianproject/analyses/3_trim/3_trim_transcript/SRR6040095_scaffold_10_1U.fq.gz /home/mathi/genome_analysis/durianproject/analyses/3_trim/3_trim_transcript/SRR6040095_scaffold_10_2U.fq.gz --readFilesCommand zcat  --outFileNamePrefix /home/mathi/genome_analysis/durianproject/analyses/10_star_mapping/SRR6040095_scaffold_10_U_mapped --outSAMtype BAM Unsorted
 ```
-
+Then, index files for the bam files were made with samtools index in the interactive session. The command can be seen below. 
+```
+for x in /home/mathi/genome_analysis/durianproject/analyses/10_star_mapping/*.bam
+do
+        samtools index $x &
+done
+```
 ## BRAKER
 ``` 
 module load bioinfo-tools
