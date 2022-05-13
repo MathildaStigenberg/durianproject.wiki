@@ -95,6 +95,6 @@ Figure 8: Heatmap showing the 35 most varied genes across the samples.
 
 
 <img width="953" alt="pca" src="https://user-images.githubusercontent.com/98012841/168392298-ad227da5-6c62-4e2e-b93d-e57eb1ebdc43.png">
-Figure 9: A PCA plot showing how similar and different each sample are. One sample corresponds to a dot and the colour correspond to tissue. 
+Figure 9: A PCA plot showing how similar and different each sample are. One sample corresponds to a dot and the colour correspond to a tissue type. 
 
 
