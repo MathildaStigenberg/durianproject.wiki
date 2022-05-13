@@ -3,7 +3,7 @@
 
 Table 1: The metadata, information about the data. 
 
-In _table 1_, the metadata can be observed. One can see all the SRR numbers per tissue, type of sample, type of tissue and the sequencing technique. 
+In _table 1_, the metadata can be observed. All the SRR numbers per tissue, type of sample, type of tissue and the sequencing technique can be seen. 
 
 
 ## FASTQC & MULTIQC
