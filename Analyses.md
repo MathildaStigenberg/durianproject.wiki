@@ -89,10 +89,12 @@ HTseq was used to count how many genes each transcriptomic read mapped to. As a 
 <img width="957" alt="heatmap1" src="https://user-images.githubusercontent.com/98012841/168392210-91a30899-2d31-4877-a0ff-9744e84a7ef2.png">
 Figure 7: Heatmap after rlog transformation, showing which samples that are similar and different to each other. 
 
+
 <img width="945" alt="heatmap2" src="https://user-images.githubusercontent.com/98012841/168392257-a0a5a8ad-4f4e-40cd-b42d-4e84a406c263.png">
 Figure 8: Heatmap showing the 35 most varied genes across the samples. 
 
+
 <img width="953" alt="pca" src="https://user-images.githubusercontent.com/98012841/168392298-ad227da5-6c62-4e2e-b93d-e57eb1ebdc43.png">
-Figure 9: A PCA plot showing how similar and different each sample is. One sample corresponds to a dot and the colour correspond to tissue. 
+Figure 9: A PCA plot showing how similar and different each sample are. One sample corresponds to a dot and the colour correspond to tissue. 
 
 
