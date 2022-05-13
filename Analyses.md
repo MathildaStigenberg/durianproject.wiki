@@ -81,3 +81,6 @@ BRAKER was used to do a structural annotation of the genome. A script was made a
 
 ## EGGNOGMAPPER
 The program eggNOGmapper was used to do a functional annotation of the assembled masked genome. A script was made and can be seen in the _code_ page section _eggnogmapper_. 
+
+## HTSEQ
+HTseq was used to count how many genes each transcriptomic read mapped to. As a result from this analysis, one can determine the expression level of specific genes. The BAM-files from the program star was used as input as well as a gff3 file from BRAKER. A script was made and can be seen in the _code_ page section _htseq_. 
