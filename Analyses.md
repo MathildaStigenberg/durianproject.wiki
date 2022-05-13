@@ -1,3 +1,11 @@
+## METADATA
+![image](https://user-images.githubusercontent.com/98012841/168289497-4632fd69-e7b3-4d12-aee5-e5c1a5649b15.png)
+
+Table 1: The metadata, information about the data. 
+
+In _table 1_, the metadata can be observed. One can see all the SRR numbers per tissue, type of sample, type of tissue and the sequencing technique. 
+
+
 ## FASTQC & MULTIQC
 The raw data obtained were quality checked by using the software FastQC. The commands used for this step can be seen in the _code_ page section _fastaqc_. Thereafter, a scaffold was chosen to continue the other analyses with. The scaffold 10 was chosen and a script was done using the program multiQC (the script can be seen in the _code_ page section _multiqc_) so that the quality reports for scaffold 10 were gathered into a summary report instead. The generated summary reports from illumina, pacbio and the trancriptome were downloaded and below can some of the results from the multiQC be seen. 
 
@@ -53,9 +61,9 @@ Quality assessment was made with QUAST. The script can be seen in the _code_ pag
 
 ![image](https://user-images.githubusercontent.com/98012841/167869538-142a67fb-07af-4573-a055-24f3415cf607.png)
 
-Table 1: A table showing the values for N50, N75, L50, L75 and the GC content for the corrected genome assembly. 
+Table 2: A table showing the values for N50, N75, L50, L75 and the GC content for the corrected genome assembly. 
 
-As can be seen in _table 1_, the value for N50 is the contig lenght that produces at least half of the assembly, so using contig length of at least 276 902 bp produces 50 % of the assembly. N75 is similar to N50 but accounts for 75 % of the assembly instead, so using contig lengths of at least 29 206 bp produces 75 % of the assembly. The value for L50 is 20, which means that 20 contigs are needed to produce at least half of the assembly. The value for L75 is 114, so 114 contigs are needed to at least produce 75 % of the assembly. The GC content is 31,44 %, so there is 31,44 % of G and C bases in the assembled genome. None of these values seems totally out of the blue, so the assumption is that the quality of the assembled genome is quite good. 
+As can be seen in _table 2_, the value for N50 is the contig lenght that produces at least half of the assembly, so using contig length of at least 276 902 bp produces 50 % of the assembly. N75 is similar to N50 but accounts for 75 % of the assembly instead, so using contig lengths of at least 29 206 bp produces 75 % of the assembly. The value for L50 is 20, which means that 20 contigs are needed to produce at least half of the assembly. The value for L75 is 114, so 114 contigs are needed to at least produce 75 % of the assembly. The GC content is 31,44 %, so there is 31,44 % of G and C bases in the assembled genome. None of these values seems totally out of the blue, so the assumption is that the quality of the assembled genome is quite good. 
 
 ![image](https://user-images.githubusercontent.com/98012841/167870004-4757ddb9-8ec2-427d-bc3d-697e88e9e062.png)
 Figure 6: The figure is visualizing the contig sizes for the corrected genome assembly. 
