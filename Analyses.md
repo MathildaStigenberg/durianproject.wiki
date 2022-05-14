@@ -57,7 +57,7 @@ Mapping of the illumina reads (scaffold 10 1P and scaffold 10 2P) against the as
 Improvement of the assembly was made by using the program pilon that required the assembly as imput as well as the aligned bam file from the previous step. A script was made and can be seen in the _code_ page section _pilon_. 
 
 ## QUAST
-Quality assessment was made with QUAST. The script can be seen in the _code_ page section _quast_.
+Quality assessment was made with QUAST and the output from the previous analysis (pilon) was used as input. The script can be seen in the _code_ page section _quast_. 
 
 ![image](https://user-images.githubusercontent.com/98012841/167869538-142a67fb-07af-4573-a055-24f3415cf607.png)
 
@@ -77,10 +77,10 @@ The program repeatMasker was used on the fasta file obtained from the pilon anal
 The program star was used in order to map the trimmed RNA-seq reads to the assembled masked genome. A script was made and can be seen in the _code_ page section _star_. 
 
 ## BRAKER
-BRAKER was used to do a structural annotation of the genome. A script was made and can be seen in the _code_ page section _braker_. 
+BRAKER was used to do a structural annotation of the genome. The masked genome obtained from the repeatMasker analysis and all bam files from the previous step when star was used were inputs when doing this analysis. A script was made and can be seen in the _code_ page section _braker_. 
 
 ## EGGNOGMAPPER
-The program eggNOGmapper was used to do a functional annotation of the assembled masked genome. A script was made and can be seen in the _code_ page section _eggnogmapper_. 
+The program eggNOGmapper was used to do a functional annotation of the assembled masked genome obtained from the repeatMasker analysis. A script was made and can be seen in the _code_ page section _eggnogmapper_. 
 
 ## HTSEQ
 HTseq was used to count how many genes each transcriptomic read mapped to. As a result from this analysis, one can determine the expression level of specific genes. The BAM-files from the program star was used as input as well as a gff3 file from BRAKER. A script was made and can be seen in the _code_ page section _htseq_. 
