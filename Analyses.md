@@ -86,7 +86,7 @@ The program eggNOGmapper was used to do a functional annotation of the assembled
 HTseq was used to count how many genes each transcriptomic read mapped to. As a result from this analysis, one can determine the expression level of specific genes. The BAM-files from the program star was used as input as well as a gff3 file from BRAKER. A script was made and can be seen in the _code_ page section _htseq_. 
 
 ## DESEQ2
-A script was done in R where the package DESeq2, gplot and RcolorBrewer were used in order to do some gene expression analyses with the output from HTseq. The output from HTseq was the amount of gene counts each transcriptomic read had. The expression analyses were visualized with two different heatmaps and one PCA plot. The script can be seen in the _code_ page section _deseq2_. 
+A script was done in R where the packages DESeq2, gplot, genefilter and RcolorBrewer were used in order to do some gene expression analyses with the output from HTseq. The output from HTseq was the amount of gene counts each transcriptomic read had. The expression analyses were visualized with one heatmap and one PCA plot. The script can be seen in the _code_ page section _deseq2_. 
  
 <img width="945" alt="heatmap2" src="https://user-images.githubusercontent.com/98012841/168392257-a0a5a8ad-4f4e-40cd-b42d-4e84a406c263.png">
 
