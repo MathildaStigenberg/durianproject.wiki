@@ -88,11 +88,11 @@ HTseq was used to count how many genes each transcriptomic read mapped to. As a 
 ## DESEQ2
 A script was done in R where the packages DESeq2, gplot, genefilter and RcolorBrewer were used in order to do some gene expression analyses with the output from HTseq. The output from HTseq was the amount of gene counts each transcriptomic read had. The expression analyses were visualized with one heatmap and one PCA plot. The script can be seen in the _code_ page section _deseq2_. 
  
-![image](https://user-images.githubusercontent.com/98012841/168429762-45da8a57-ab2e-4bbe-a42a-597908ef0b1c.png)
+![image](https://user-images.githubusercontent.com/98012841/168430538-bc9da157-4051-4619-9cea-48a593d26720.png)
 
 Figure 7: Heatmap showing the 10 most varied genes across the samples. 
 
-In _figure 7_, one can see a heatmap of the genes with the highest variance. Gene g2884.t1.exon4 express really much in SRR6040095_U, which corresponds to a sample taken from the aril. 
+In _figure 7_, one can see a heatmap of the genes with the highest variance. The gene g2884.t1.exon4 express really much since it has a dark red colour in SRR6040095_U, which corresponds to the tissue aril from the musang king cultivar. Another gene that express much is g2734.t1.exon1 in SRR6156069, which corresponds to the tissue aril from the monthong cultivar. Two genes that express slightly less but really much anyway are g3157.t1.exon3 and g302.t1.exon1. G3157.t1.exon3 express much in SRR6156066, which correspond to tissue aril from the monthong cultivar. G302.t1.exon 1 express much in SRR6156067, which corresponds to tissue aril from the monthong cultivar. 
 
 <img width="953" alt="pca" src="https://user-images.githubusercontent.com/98012841/168392298-ad227da5-6c62-4e2e-b93d-e57eb1ebdc43.png">
 
