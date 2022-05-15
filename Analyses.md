@@ -16,7 +16,7 @@ Figure 1: A graph of the mean quality scores of the illumina reads.
 As one can see in _figure 1_, the quality of the illumina reads are quite high, since the curves are located in the green area. These might have a high quality due to the fact that illumina reads have a low error rate. It is important that these reads have a high quality since the reads are later going to be used for correcting the genome assembly by mapping the reads to the genome assembly and use pilon. Since the quality is good, the correcting of the genome assembly will probably be good as well. 
 
 **Pacbio quality report**
-![image](https://user-images.githubusercontent.com/98012841/165519723-790c0447-2f7c-49c9-922f-2ff1c4da3b98.png)
+![image](https://user-images.githubusercontent.com/98012841/168482355-d2cbb413-1d85-4c96-b6bc-acc76dfdfc96.png)
 Figure 2: A graph of the mean quality score of the pacbio read.
 
 From _figure 2_, one can conclude that the quality of the pacbio read across the base pairs is pretty bad since the curve is located in the red area. This can be due to the fact that pacbio read has a higher error rate than the illumina reads. 
