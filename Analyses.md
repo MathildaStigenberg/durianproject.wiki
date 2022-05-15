@@ -7,7 +7,7 @@ In _table 1_, the metadata can be observed. All the SRR numbers per tissue, type
 
 
 ## FASTQC & MULTIQC
-The raw data obtained were quality checked by using the software fastQC. The commands used for this step can be seen in the _code_ page section _fastaqc_. Thereafter, a scaffold was chosen to continue the other analyses with. The scaffold 10 was chosen and a script was done using the program multiQC (the script can be seen in the _code_ page section _multiqc_) so that the quality reports for scaffold 10 were gathered into a summary report instead for illumina reads and the trancriptomic reads. MultiQC was unnecessary to use on the pacbio read, since only one fastQC report for pacbio existed. Below, one can observe som results from the fastQC report for pacbio as well as some results from the multiQC for illumina and the transcriptome. 
+The raw data obtained were quality checked by using the software fastQC. The commands used for this step can be seen in the _code_ page section _fastaqc_. Thereafter, a scaffold was chosen to continue the other analyses with. The scaffold 10 was chosen and a script was done using the program multiQC (the script can be seen in the _code_ page section _multiqc_) so that the quality reports for scaffold 10 were gathered into a summary report instead for illumina reads and the trancriptomic reads. Below, one can observe som results from the fastQC report for pacbio as well as some results from the multiQC for illumina and the transcriptome. 
 
 **Illumina quality report**
 ![image](https://user-images.githubusercontent.com/98012841/165523687-6c0ce9d5-6207-49e0-a89c-7e6159dec38d.png)
