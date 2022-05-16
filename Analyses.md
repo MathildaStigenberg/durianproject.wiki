@@ -59,16 +59,16 @@ Improvement of the assembly was made by using the program pilon that required th
 ## QUAST
 Quality assessment was made with QUAST and the output from the previous analysis (pilon) was used as input. The script can be seen in the _code_ page section _quast_. 
 
-![image](https://user-images.githubusercontent.com/98012841/167869538-142a67fb-07af-4573-a055-24f3415cf607.png)
+![image](https://user-images.githubusercontent.com/98012841/168591089-6d39f78f-2191-4af2-a374-e4ea6ee5826f.png)
 
-Table 2: A table showing the values for N50, N75, L50, L75 and the GC content for the corrected genome assembly. 
+Table 2: A table showing the values for N50, N75, L50 and L75 for the corrected genome assembly. 
 
-As can be seen in _table 2_, the value for N50 is the contig length that produces at least half of the assembly, so using contig length of at least 276 902 bp produces 50 % of the assembly. N75 is similar to N50 but accounts for 75 % of the assembly instead, so using contig lengths of at least 29 206 bp produces 75 % of the assembly. The value for L50 is 20, which means that 20 contigs are needed to produce at least half of the assembly. The value for L75 is 114, so 114 contigs are needed to at least produce 75 % of the assembly. The GC content is 31,44 %, so there is 31,44 % of G and C bases in the assembled genome. None of these values seems totally out of the blue, so the assumption is that the quality of the assembled genome is quite good. 
+As can be seen in _table 2_, the value for N50 is the contig length that produces at least half of the assembly, so using contig lengths of at least 276 902 bp produces 50 % of the assembly. N75 is similar to N50 but accounts for 75 % of the assembly instead, so using contig lengths of at least 29 206 bp produces 75 % of the assembly. The value for L50 is 20, which means that 20 contigs are needed to produce at least half of the assembly. The value for L75 is 114, so 114 contigs are needed to at least produce 75 % of the assembly. None of these values seems totally out of the blue, so the assumption is that the quality of the assembled genome is quite good. 
 
-![image](https://user-images.githubusercontent.com/98012841/167870004-4757ddb9-8ec2-427d-bc3d-697e88e9e062.png)
-Figure 6: The figure is visualizing the contig sizes for the corrected genome assembly. 
+![image](https://user-images.githubusercontent.com/98012841/168593316-cec9e0ae-fad3-4052-bc7c-2b80b2681d03.png)
+Figure 6: The figure is visualizing the GC content for the corrected genome assembly. 
 
-As one can see from _figure 6_, the contig size increases. There are both short and long contigs in the corrected assembled genome and it looks like there is a normal distribution of short and long reads. The plot is cumulative and there is no sudden peak, so one can conclude that the quality of the corrected genome is good. 
+As one can see from _figure 6_, the GC content is around 33 %, and it looks like a normal distribution. It is good that there is only one peak, since that means that there is probably no contamination. The conclusion is that the quality of the assembled genome is good!
 
 ## REPEATMASKER
 The program repeatMasker was used on the fasta file obtained from the pilon analysis. This program was used in order to improve the prediction accuracy  by masking the repeats in the genome. The type of masking used was hardmasking, which means that the letter N replaced repetitive regions. A script was made and can be seen in the _code_ page section _repeatmasker_. 
@@ -94,7 +94,6 @@ Figure 7: A PCA plot showing how similar and different each sample are. One samp
 
 In _figure 7_, one can see that samples from leaf, root and stem are pretty similar and have low variance since these dots are close to one another in the plot. This could be due to the fact that the gene expressions similar in these tissues and that is why these dots vary only a little. Similarly, if one look at the three dots close to each other that corresponds to two aril from monthong and one aril from the musang king, one can conclude that the expression for those are quite similar. However, these are far away from the rest of the dots, which may be due to the fact that these dots express more than for example the tissues leaf, stem and root. Furthermore, two dots are also close to each other, and these are arils from musang king. These probably also have similar expression level. There is also one dot corresponding to aril from musang king that is far away from all the other dots, which propably means that this sample has a high variance compared to the other samples. Similarly, there is also one dot corresponding to aril from monthong that is far away from the other, and the conclusion is that this sample also differ a lot in expression level in comparsion with the others. 
 Since all the arils are pretty far away from one another, the conclusion is that maybe taste and smell differ from fruit to fruit. 
-
 
 ![image](https://user-images.githubusercontent.com/98012841/168430538-bc9da157-4051-4619-9cea-48a593d26720.png)
 
