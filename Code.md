@@ -3,7 +3,7 @@ In order to run the program FastQC, the modules bioinfo-tools and FastQC/0.11.9 
 ```
 module load bioinfo-tools FastQC/0.11.9
 ```
-Then, when standing in the appropriate directory for these quality analyses, these commands below were run in order to obtain quality control for the raw data. 
+Then, when standing in the appropriate directory for these quality analyses, the commands below were run in order to obtain quality control for the raw data. 
 ```
 fastqc -o /home/mathi/genome_analysis/durianproject/analyses/1_fastqc_illumina/ -t 2 *.fastq.gz
 ```
