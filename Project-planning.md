@@ -40,5 +40,8 @@ The metadata is going to be stored in a table. There will is one sample per row 
 
 The code and the data (such as figures, text, results) are going to be separated in the working directory. The code is going to be in a repository with version control (github) in order to track the coding process and be able to go back to a previous code that works if the current code has errors. A readme file will exist where the workflow is explained in which order the codes are executed. The files will have informative and unique names to avoid confusion when searching for different files. Folder and file names will start with a number, since then the order of when files/folders were created can be tracked. Big data files will be compressed in order to save space.
  
+![image](https://user-images.githubusercontent.com/98012841/168821488-12fe8001-81a1-42d5-9420-838cbe8dcf2c.png)
+
+Figure 2: Here one can see the structure of the folders and files belonging to this project.
 
 
