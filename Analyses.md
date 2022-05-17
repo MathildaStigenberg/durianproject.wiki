@@ -41,8 +41,7 @@ Trimmed data that previously was untrimmed:
 ![image](https://user-images.githubusercontent.com/98012841/165520662-a055677d-1ac9-447f-81c0-f09f0d7a103c.png)
 Figure 5: A graph of the mean quality scores of the newly trimmed transcriptomic reads. 
 
-In this figure, _figure 5_, one can see the newly trimmed transcriptomic reads that have been trimmed with trimmomatic. The quality of these trimmed transcriptomic reads are quite high since the curves are located in the green area. If comparing with _figure 4_, the quality is quite similar for 2 of the reads. However, this graph also have 2 additional reads which have a lower quality than the other 2 in this graph. This may be due to the fact that 
-the reads are now cropped compared to before, since they are now trimmed. 
+In this figure, _figure 5_, one can see the newly trimmed transcriptomic reads that have been trimmed with trimmomatic. The quality of these trimmed transcriptomic reads are quite high since the curves are located in the green area. If comparing with _figure 4_, there are four reads now instead of two reads. These are forward and reverse for unpaired reads as well forward and reverse for paired-end reads. 
 
 ## CANU
 The pacbio scaffold 10 data was assembled using the program canu. A script was made and can be seen in the _code_ page section _canu_ and was run with the command sbatch. 
