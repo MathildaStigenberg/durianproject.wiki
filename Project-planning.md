@@ -42,6 +42,6 @@ The code and the data (such as figures, text, results) are going to be separated
  
 ![image](https://user-images.githubusercontent.com/98012841/168821488-12fe8001-81a1-42d5-9420-838cbe8dcf2c.png)
 
-Figure 2: Here one can see the structure of the folders and files belonging to this project.
+Figure 2: Here one can see the organization of the folders and files belonging to this project.
 
 
