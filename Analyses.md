@@ -62,12 +62,12 @@ Quality assessment was made with QUAST and the output from the previous analysis
 
 Table 2: A table showing the values for N50, N75, L50 and L75 for the corrected genome assembly. 
 
-As can be seen in _table 2_, the value for N50 is the contig length that produces at least half of the assembly, so using contig lengths of at least 276 902 bp produces 50 % of the assembly. N75 is similar to N50 but accounts for 75 % of the assembly instead, so using contig lengths of at least 29 206 bp produces 75 % of the assembly. The value for L50 is 20, which means that 20 contigs are needed to produce at least half of the assembly. The value for L75 is 114, so 114 contigs are needed to at least produce 75 % of the assembly. These values are quite high and none of these values seems totally out of the blue, so the assumption is that the quality of the assembled genome is quite good. 
+As can be seen in _table 2_, the value for N50 is the contig length that produces at least half of the assembly, so using contig lengths of at least 276 902 bp produces 50 % of the assembly. N75 is similar to N50 but accounts for 75 % of the assembly instead, so using contig lengths of at least 29 206 bp produces 75 % of the assembly. The value for L50 is 20, which means that 20 contigs are needed to produce at least half of the assembly. The value for L75 is 114, so 114 contigs are needed to at least produce 75 % of the assembly. These values are quite high and none of these values seems totally out of the blue.
 
 ![image](https://user-images.githubusercontent.com/98012841/168593316-cec9e0ae-fad3-4052-bc7c-2b80b2681d03.png)
 Figure 6: The figure is visualizing the GC content for the corrected genome assembly. 
 
-As one can see from _figure 6_, the GC content is around 33 %, and it looks like a normal distribution. It is good that there is only one peak, since that means that there is probably no contamination of other species. The conclusion is that the quality of the assembled genome is good!
+As one can see from _figure 6_, the GC content is around 33 %, and it looks like a normal distribution. It is good that there is only one peak, since that means that there is probably no contamination of other species. The conclusion is that the quality of the assembled genome is quite good because of this!
 
 ## REPEATMASKER
 The program repeatMasker was used on the fasta file obtained from the pilon analysis. This program was used in order to improve the prediction accuracy  by masking the repeats in the genome. The type of masking used was hardmasking, which means that the letter N replaced repetitive regions. A script was made and can be seen in the _code_ page section _repeatmasker_. 
