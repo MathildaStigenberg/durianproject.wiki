@@ -73,17 +73,17 @@ As one can see from _figure 6_, the GC content is around 31-33 %, and it looks l
 The program repeatMasker was used on the fasta file obtained from the pilon analysis. This program was used in order to improve the prediction accuracy  by masking the repeats in the genome. The type of masking used was hardmasking, which means that the letter N replaced repetitive regions. A script was made and can be seen in the _code_ page section _repeatmasker_. A file named pilon.fasta.masked was generated, which contained the masked assembled genome. 
 
 ## STAR
-The program star was used in order to map the trimmed RNA-seq reads to the masked assembled genome. A script was made and can be seen in the _code_ page section _star_. Bam-files were generated containing the reads aligned to the masked assembled genome. 
+The program STAR was used in order to map the trimmed RNA-seq reads to the masked assembled genome. A script was made and can be seen in the _code_ page section _star_. Bam-files were generated containing the reads aligned to the masked assembled genome. 
 
 ## BRAKER
-BRAKER was used to do a structural annotation of the genome. The masked genome obtained from the repeatMasker analysis and all bam files from the previous step when star was used were inputs when doing this analysis. A script was made and can be seen in the _code_ page section _braker_. A file was generated called augustus.hints.gff3, which contained the structural annotation of the genome and was important for finding out which positions the upregulated genes were located in the genome. 
+BRAKER was used to do a structural annotation of the genome. The masked genome obtained from the repeatMasker analysis and all bam files from the previous step when STAR was used were inputs when doing this analysis. A script was made and can be seen in the _code_ page section _braker_. A file was generated called augustus.hints.gff3, which contained the structural annotation of the genome and was important for finding out which positions the upregulated genes were located in the genome. 
 
 ## EGGNOGMAPPER
 The program eggNOGmapper was used to do a functional annotation of the assembled masked genome obtained from the repeatMasker analysis. A script was made and can be seen in the _code_ page section _eggnogmapper_. Two files that were important for the interpretation of the functions of genes were generated named functional_annotation.emapper.annotations and functional_annotation.emapper.gff. 
 
 
 ## HTSEQ
-HTseq was used to count how many genes each transcriptomic read mapped to. As a result from this analysis, one can determine the expression level of specific genes. The bam-files from the program star was used as input as well as a gff3 file from BRAKER. A script was made and can be seen in the _code_ page section _htseq_. Files containing the read counts were generated from this step and used in the DESeq2 analysis. 
+HTseq was used to count how many genes each transcriptomic read mapped to. As a result from this analysis, one can determine the expression level of specific genes. The bam-files from the program STAR was used as input as well as a gff3 file from BRAKER. A script was made and can be seen in the _code_ page section _htseq_. Files containing the read counts were generated from this step and used in the DESeq2 analysis. 
 
 ## DESEQ2
 A script was done in R where the packages DESeq2, gplot, genefilter and RcolorBrewer were used in order to do some gene expression analyses with the output from HTseq. The output from HTseq was the amount of gene counts each transcriptomic read had. The expression analyses were visualized with one heatmap and one PCA plot. The script can be seen in the _code_ page section _deseq2_. 
